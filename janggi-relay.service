@@ -1,0 +1,15 @@
+[Unit]
+Description=Janggi 온라인 대국 중계서버 (janggi-relay)
+After=network.target
+
+[Service]
+Type=simple
+User=uijin
+WorkingDirectory=/opt/janggi_svr
+ExecStart=/opt/janggi_svr/janggi-relay
+Environment=PORT=8080
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
