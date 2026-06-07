@@ -22,4 +22,5 @@ sudo systemctl restart janggi-relay
 
 echo "▸ 상태"
 sudo systemctl --no-pager status janggi-relay | head -12
-echo "✓ 배포 완료 — ws://<서버주소>:8080/ws  (헬스체크: curl localhost:8080/healthz)"
+PORT_IN_USE="$(grep -oE 'PORT=[0-9]+' janggi-relay.service | cut -d= -f2)"
+echo "✓ 배포 완료 — ws://<서버주소>:${PORT_IN_USE}/ws  (헬스체크: curl localhost:${PORT_IN_USE}/healthz)"

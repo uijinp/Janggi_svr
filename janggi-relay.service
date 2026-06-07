@@ -7,7 +7,7 @@ Type=simple
 User=uijin
 WorkingDirectory=/opt/janggi_svr
 ExecStart=/opt/janggi_svr/janggi-relay
-Environment=PORT=8080
+Environment=PORT=8090
 Restart=on-failure
 RestartSec=3
 
